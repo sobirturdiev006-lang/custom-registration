@@ -11,7 +11,7 @@ ENV = dotenv_values(BASE_DIR / '.env')
 
 SECRET_KEY = ENV.get('SECRET_KEY')
 
-DEBUG = True
+DEBUG = ENV.get('DEBUG', 'False') == 'True'
 
 ALLOWED_HOSTS = ['*']
 
