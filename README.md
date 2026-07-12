@@ -110,11 +110,6 @@ Authorization: Bearer <access_token>
 ```env
 SECRET_KEY=your_secret_key
 DEBUG=True
-DATABASE_URL=sqlite:///db.sqlite3
-EMAIL_HOST=smtp.gmail.com
-EMAIL_PORT=587
-EMAIL_HOST_USER=your_email@gmail.com
-EMAIL_HOST_PASSWORD=your_password
 ```
 cp .env.example .env
 ---
